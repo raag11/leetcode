@@ -191,6 +191,7 @@ while (problem_unsolved) {
 | [3501-maximize-active-section-with-trade-ii](https://github.com/raag11/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/raag11/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/raag11/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/raag11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -198,6 +199,7 @@ while (problem_unsolved) {
 | [0075-sort-colors](https://github.com/raag11/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/raag11/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/raag11/leetcode/tree/master/0344-reverse-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/raag11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
